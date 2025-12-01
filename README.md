@@ -26,7 +26,7 @@ This application allows the user to choose from several surveys: friendship, men
 
 ## Authors
 
-**Cristina Defoe
+Cristina Defoe
 
 ## Acknowledgments
 
