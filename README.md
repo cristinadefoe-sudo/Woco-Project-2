@@ -26,11 +26,7 @@ This application allows the user to choose from several surveys: friendship, men
 
 ## Authors
 
-**Amy Austin
-
 **Cristina Defoe
-
-**Nick Tsoukas 
 
 ## Acknowledgments
 
